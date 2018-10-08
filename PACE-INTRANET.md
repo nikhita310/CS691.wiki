@@ -1,4 +1,4 @@
-**TEAM**
+# TEAM
 *  Nikhita Patil
 *  Sonal Sahu
 *  Akshay Mehta
