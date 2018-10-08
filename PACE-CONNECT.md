@@ -13,6 +13,6 @@ PACE Intranet is an app for new or current Pace students.It will allow students 
 [Idea Proposal](https://github.com/nikhita310/CS691/wiki)
 
 # Schedule
-[Calendar](https://calendar.google.com/calendar/r)
+[Calendar](https://calendar.google.com/calendar?cid=bTg0c3JlZzJrZWM0OTZzajk3YmxxbjJ2Y29AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 
