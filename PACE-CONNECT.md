@@ -1,8 +1,8 @@
 # TEAM - Product Owners
-*  Nikhita Patil
-*  Sonal Sahu
-*  Akshay Mehta
-*  Shardul Virkar
+*  Nikhita Patil np07024n@pace.edu
+*  Sonal Sahu ss88496@pace.edu
+*  Akshay Mehta am80262n@pace.edu
+*  Shardul Virkar 
 *  Mable Macwan
 *  Drashti Patel
 
