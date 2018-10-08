@@ -19,6 +19,7 @@ Pace Connect app will help new students with the following features:-
 * Chat with other senior students in Pace.
 * To buy or sell items as per need.
 * Help students to stay updated through notifications about the events happening in Pace.
+* Find carrer oppurtunities through connecting Pace alumni.
 
 # 6.What are the major features of the app?
 Major features of the app are:-
