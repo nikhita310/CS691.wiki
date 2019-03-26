@@ -18,9 +18,12 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 # Technical Paper
 [Technical Paper Pace Connect](https://github.com/nikhita310/Pace-Connect/blob/master/TechnicalDocument_Team2.docx)
 
-# Project 1 Deliverable Presentation
+# Project 1 Final Deliverable Presentation
 [Project 1 Final Presentation](https://github.com/nikhita310/CS691/blob/master/PACE%20CONNECT-Deliverable4.pptx)
 
 # User Manual 
 [User Manual](https://github.com/nikhita310/Pace-Connect/blob/master/User%20Manual.docx)
+
+# Code
+[Pace Connect Source Code](https://github.com/nikhita310/CS691/blob/master/PaceConnectSourceCode.zip)
 
