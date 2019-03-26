@@ -15,4 +15,12 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 # Schedule
 [Calendar](https://calendar.google.com/calendar?cid=bTg0c3JlZzJrZWM0OTZzajk3YmxxbjJ2Y29AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
+# Technical Paper
+[Technical Paper Pace Connect](https://github.com/nikhita310/Pace-Connect/blob/master/TechnicalDocument_Team2.docx)
+
+# Project 1 Deliverable Presentation
+[Project 1 Final Presentation](https://github.com/nikhita310/CS691/blob/master/PACE%20CONNECT-Deliverable4.pptx)
+
+# User Manual 
+[User Manual](https://github.com/nikhita310/Pace-Connect/blob/master/User%20Manual.docx)
 
