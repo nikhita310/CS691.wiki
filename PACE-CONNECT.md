@@ -29,7 +29,7 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 [User Manual](https://drive.google.com/open?id=1zBCAC5OOjbidyzlZu9j-JKZBXEtblGJW)
 
 # Code
-[Pace Connect Source Code](https://github.com/nikhita310/CS691/blob/master/PaceConnectSourceCode.zip)
+[Pace Connect Source Code](https://drive.google.com/open?id=1JkmiMJtQvHRrJMyjO1_EUz4-FCUd4fRY)
 
 # Project 2 Presentations
 [Sprint 1 Presentation](https://github.com/nikhita310/CS691/blob/master/Sprint1-PaceConnect.pptx)
