@@ -20,10 +20,10 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 [Technical Paper Pace Connect](https://github.com/nikhita310/Pace-Connect/blob/master/TechnicalDocument_Team2.docx)
 
 # Project 1 Deliverables
-[Project 1 Deliverable 1](https://drive.google.com/open?id=1ez4oWiAnoR6YG3buufPvmDkvzPjSb1Li)
-[Project 1 Deliverable 2](https://drive.google.com/open?id=1Hv0WMxSHaKv4D30jdmSd8cSAgDTqNVpD)
-[Project 1 Deliverable 3](https://drive.google.com/open?id=1Hv0WMxSHaKv4D30jdmSd8cSAgDTqNVpD)
-[Project 1 Final Presentation](https://drive.google.com/open?id=1gYDCtxL0LK_XGs7u5khq23UtP6SJ3y9I)
+* [Project 1 Deliverable 1](https://drive.google.com/open?id=1ez4oWiAnoR6YG3buufPvmDkvzPjSb1Li)
+* [Project 1 Deliverable 2](https://drive.google.com/open?id=1Hv0WMxSHaKv4D30jdmSd8cSAgDTqNVpD)
+* [Project 1 Deliverable 3](https://drive.google.com/open?id=1VWYc45Cqyw0v_PCmWQ6I4X7ISi-_DS5a)
+* [Project 1 Final Presentation](https://drive.google.com/open?id=1gYDCtxL0LK_XGs7u5khq23UtP6SJ3y9I)
 
 # User Manual 
 [User Manual](https://github.com/nikhita310/Pace-Connect/blob/master/User%20Manual.docx)
