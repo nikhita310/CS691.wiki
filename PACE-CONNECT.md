@@ -1,5 +1,5 @@
 # TEAM
-*  ![Nikhita Patil](https://drive.google.com/open?id=1iuQbiotNAsC64PjAJ89OtCCVqAsvndVK)
+* (https://drive.google.com/open?id=1iuQbiotNAsC64PjAJ89OtCCVqAsvndVK)
 Nikhita Patil np07024n@pace.edu
 *  Sonal Sahu ss88496@pace.edu
 *  Akshay Mehta am80262n@pace.edu
