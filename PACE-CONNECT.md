@@ -1,5 +1,5 @@
 # TEAM
-* ![](https://github.com/nikhita310/CS691/blob/master/NikhitaPatil.jpg)
+![Pace Connect Team](https://github.com/nikhita310/CS691/blob/master/TeamPhoto.PNG)
 # Nikhita Patil np07024n@pace.edu
 *  Sonal Sahu ss88496@pace.edu
 *  Akshay Mehta am80262n@pace.edu
