@@ -1,6 +1,6 @@
 # TEAM
 ![Pace Connect Team](https://github.com/nikhita310/CS691/blob/master/TeamPhoto.PNG)
-* Nikhita Patil np07024n@pace.edu Product Owner Developer Tester
+* Nikhita Patil np07024n@pace.edu Scrum Master Developer Tester
 *  Sonal Sahu ss88496@pace.edu Developer Tester
 *  Akshay Mehta am80262n@pace.edu Developer Tester
 *  Shardul Virkar sv38312n@pace.edu Developer Tester
