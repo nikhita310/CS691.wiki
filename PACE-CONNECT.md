@@ -27,6 +27,10 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 # User Manual 
 [User Manual](https://drive.google.com/open?id=1zBCAC5OOjbidyzlZu9j-JKZBXEtblGJW)
 
+# Architecture
+[Architecture](https://drive.google.com/open?id=1zBCAC5OOjbidyzlZu9j-JKZBXEtblGJW)
+[App Flow](https://drive.google.com/open?id=1zBCAC5OOjbidyzlZu9j-JKZBXEtblGJW)
+
 # Code
 [Pace Connect Source Code](https://github.com/AkshayMehta78/Pace-connect)
 
