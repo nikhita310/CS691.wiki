@@ -49,5 +49,5 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 ## 4. Firebase
 ## 5. Jira
 ## 6. Git
-## 7. XCode
+## 7. Android Studio
 
