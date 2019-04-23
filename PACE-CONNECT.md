@@ -43,11 +43,11 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 [Pace Connect Testcases](https://drive.google.com/open?id=1SzAcBu9dwFmoCY4c8NoTGPZvC12yjUo4)
 
 # Technologies/ Tools
-**1. Android**
-**2. Java**
-**3. XML**
-**4. Firebase**
-**5. Jira**
-**6. Git**
-**7. XCode**
+## 1. Android
+## 2. Java
+## 3. XML
+## 4. Firebase
+## 5. Jira
+## 6. Git
+## 7. XCode
 
