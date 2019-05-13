@@ -39,6 +39,9 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 # Testcases
 [Pace Connect Testcases](https://drive.google.com/open?id=1SzAcBu9dwFmoCY4c8NoTGPZvC12yjUo4)
 
+# Burndown Charts
+[Pace Connect Burndown](https://drive.google.com/file/d/1aGarV8o3lu7SsefcAmtWjKveZ2L6RepV/view?usp=sharing)
+
 # Technologies/ Tools
 ## 1. Android
 ## 2. Java
