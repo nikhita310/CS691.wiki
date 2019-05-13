@@ -12,9 +12,6 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 # Idea Proposal
 [Idea Proposal](https://github.com/nikhita310/CS691/wiki/Idea-Proposal)
 
-# Schedule
-[Calendar](https://calendar.google.com/calendar?cid=bTg0c3JlZzJrZWM0OTZzajk3YmxxbjJ2Y29AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
-
 # Technical Paper
 [Technical Paper Pace Connect](https://drive.google.com/open?id=1VWYc45Cqyw0v_PCmWQ6I4X7ISi-_DS5a)
 
