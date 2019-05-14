@@ -52,3 +52,9 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 ## 6. Git
 ## 7. Android Studio
 
+# Project Management Implementations:
+## 1. Agile Methodologies
+
+# Source Code Management
+## Github
+
