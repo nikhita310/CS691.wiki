@@ -40,7 +40,7 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 [Technical Paper Pace Connect](https://drive.google.com/file/d/1RC5yvI0bdL055khLIOBYjY5gsMQnnCOF/view?usp=sharing)
 
 # User Manual
-[Pace Connect User Manual](https://drive.google.com/file/d/1hVPMS93bDRUy7MYQ40n6rJJDKZa1g7r6/view?usp=sharing)
+[Pace Connect User Manual](https://drive.google.com/file/d/1_CHJLBr0xnFkEcFv259ueclVxIthYBX6/view?usp=sharing)
 
 # Technologies/ Tools
 ## 1. Android
