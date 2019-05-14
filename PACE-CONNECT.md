@@ -12,17 +12,11 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 # Idea Proposal
 [Idea Proposal](https://github.com/nikhita310/CS691/wiki/Idea-Proposal)
 
-# Technical Paper
-[Technical Paper Pace Connect](https://drive.google.com/file/d/1RC5yvI0bdL055khLIOBYjY5gsMQnnCOF/view?usp=sharing)
-
 # Project 1 Deliverables
 * [Sprint 1 Deliverable 1](https://drive.google.com/open?id=1ez4oWiAnoR6YG3buufPvmDkvzPjSb1Li)
 * [Sprint 2 Deliverable 2](https://drive.google.com/open?id=1Hv0WMxSHaKv4D30jdmSd8cSAgDTqNVpD)
 * [Sprint 3 Deliverable 3](https://drive.google.com/open?id=1VWYc45Cqyw0v_PCmWQ6I4X7ISi-_DS5a)
 * [Sprint 4 Final Presentation](https://drive.google.com/open?id=1gYDCtxL0LK_XGs7u5khq23UtP6SJ3y9I)
-
-# User Manual 
-[User Manual](https://drive.google.com/open?id=1zBCAC5OOjbidyzlZu9j-JKZBXEtblGJW)
 
 # Architecture
 ![Architecture](https://github.com/nikhita310/CS691/blob/master/Architecture.png)
@@ -41,6 +35,9 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 
 # Burndown Charts
 [Pace Connect Burndown](https://drive.google.com/file/d/1dSe_DXNQMb2vPGZ7TyrmkbS_6vlMj0sp/view?usp=sharing)
+
+# Technical Paper
+[Technical Paper Pace Connect](https://drive.google.com/file/d/1RC5yvI0bdL055khLIOBYjY5gsMQnnCOF/view?usp=sharing)
 
 # User Manual
 [Pace Connect User Manual](https://drive.google.com/file/d/1hVPMS93bDRUy7MYQ40n6rJJDKZa1g7r6/view?usp=sharing)
