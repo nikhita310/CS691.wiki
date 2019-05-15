@@ -31,6 +31,9 @@ PACE Connect is an app for new or current Pace students.It will allow students t
 * [Sprint 3 Deliverable 3](https://drive.google.com/file/d/1Kc0tO2hve2XwlHoIKfVI3MqiGBxbMuBt/view?usp=sharing)
 * [Sprint 4 Deliverable 4](https://drive.google.com/file/d/1WzYSNRO-mWJtE0xdrREukZguS1Ysx4fX/view?usp=sharing)
 
+# User Stories/Tasks
+[Pace Connect User Stories](https://drive.google.com/file/d/1903G496jWNf6U5GB73ELmWgXArq8tCJm/view?usp=sharing)
+
 # Testcases
 [Pace Connect Testcases](https://drive.google.com/file/d/1eUsB451g8u-kXcVou5mJQ753X6Owk6Jl/view?usp=sharing)
 
