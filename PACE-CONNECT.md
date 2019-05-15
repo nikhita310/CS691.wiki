@@ -1,6 +1,6 @@
 # TEAM
 ![Pace Connect Team](https://github.com/nikhita310/CS691/blob/master/TeamPhoto.PNG)
-* Nikhita Patil np07024n@pace.edu Scrum
+* Nikhita Patil np07024n@pace.edu
 *  Sonal Sahu ss88496@pace.edu
 *  Akshay Mehta am80262n@pace.edu
 *  Shardul Virkar sv38312n@pace.edu
